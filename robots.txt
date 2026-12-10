@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://atomunderemporium.github.io/godot-engine-offline-installer-windows-macos-linux/sitemap.xml
